@@ -1,7 +1,7 @@
 # Data Driven Robotic Art
 
 
-### Printing your data
+### 1. Printing your data
 ```python
 import pandas as pd  # Import pandas library
 
@@ -10,7 +10,7 @@ my_data = pd.read_csv("my_data_choice.csv")
 print(my_data.head())
 ```
 
-### Plotting your data
+### 2. Plotting your data
 ```python
 import matplotlib.pyplot as plt
 
@@ -28,7 +28,7 @@ plt.grid(True)
 plt.show()
 ```
 
-### Running Linear Regression
+### 3. Running Linear Regression
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
